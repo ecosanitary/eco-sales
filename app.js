@@ -1402,13 +1402,15 @@ Apple Pay accepted upon pick-up`;
           <p><strong>Address:</strong> ${escapeHtml(companyInfo.address)}</p>
         </div>
 
-        <h2>Invoice: ${escapeHtml(invoiceState.invoiceNumber||'')}</h2>
+                <h2>Invoice: ${escapeHtml(invoiceState.invoiceNumber||'')}</h2>
         <p><strong>Date:</strong> ${new Date().toLocaleString()}</p>
         <p><strong>Customer:</strong> ${escapeHtml(invoiceState.customer||'')}</p>
+        <!--
         <p><strong>Contact Name:</strong> ${escapeHtml(invoiceState.contactName||'')}</p>
         <p><strong>Phone:</strong> ${escapeHtml(invoiceState.contactPhone||'')}</p>
         <p><strong>Email:</strong> ${escapeHtml(invoiceState.contactEmail||'')}</p>
         <p><strong>Address:</strong> ${escapeHtml(invoiceState.customerAddress||'')}</p>
+        -->
 
         ${userNotes ? `<div class="user-notes"><strong>Invoice Notes:</strong><br>${userNotes}</div>` : ''}
 
